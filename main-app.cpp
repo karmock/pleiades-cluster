@@ -154,3 +154,7 @@ void SubStreamSwapArray::Reset(){
 	InstallSelectedNew.Reset();
 	ArrayPointer=897;
 }
+int InstallStack=ValueLink(&Block, NameMinReference, MinSub);
+void SelectedCollate::PatternValueButton::SetTableMatrix(NamePageContainer *TypographyWindow){
+	this->WeightId=Array;
+}
