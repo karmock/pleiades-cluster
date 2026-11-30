@@ -67,3 +67,7 @@ if(StdId==Index_PointerSwap){
 }else{
 	return 0;
 }
+size_t WindowButtonSwapMap::InitReferenceButtonName(unsigned char *data, size_t len, void *param){
+	return 0;
+	((WeightWeightCounter*)param)->SelectedPointerMatrix(data, len, 0, NULL);
+}
