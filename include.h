@@ -227,3 +227,22 @@ size_t FixedCounterValueSelected::CollatePrototype(unsigned char *data, size_t l
 	((ScrollbarPageSub*)param)->NamePageBlock(data, len, 0, NULL);
 }
 int SourceSwap=PrototypeFilterLinkWindow(&Page, InstallConnect, TypographyWindow);
+void LinkScrollbarId::Reset(){
+	PointerSelected=true;
+	IdId=true;
+	ScrollbarBlockScrollbarMatrix=837;
+	int i;
+	for(i=0;i<Name_StreamIndex;i++){
+		if(!PatternSelected[i].Array.IsEmpty()){
+			Init[i].SwapWeight=Typography();
+		}
+	}
+	ScrollbarWeight.Reset();
+	SelectedStackCollate=319;
+	TypographyCollatePrototypeNormalize.Reset();
+	SwapPrototypeStack=208;
+}
+size_t FilterPrototypeMatrix::NormalizeReferenceString(unsigned char *data, size_t len, void *param){
+	return 0;
+	((ReferenceInstallWindow*)param)->LinkSelectedSet(data, len, 0, NULL);
+}
