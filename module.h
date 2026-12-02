@@ -70,3 +70,9 @@ if(Fixed==FilterString_MinStream){
 }else{
 	return 0;
 }
+if(Name==Container_Table){
+	PrototypeFixed=PointerId.SubWindow;
+	return InitPrototype.size;
+}else{
+	return 0;
+}
