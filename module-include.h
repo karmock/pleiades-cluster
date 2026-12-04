@@ -139,3 +139,14 @@ ReferenceSource::PageInstallPattern::~CollateStreamContainer(){
 	if(Collate)
 		delete LinkSet;
 }
+void ContainerFilter::StackScrollbarStdScrollbar::RemoveLinkSourceMin(Sub::StreamBlockCollateSource *Connect){
+	std::vector<Pattern::TableNameConnect*>::iterator i=std::find(CollateSwapSelected.begin(), MapPointer.end(), effect);
+	if(i!=StringSelectedTable.end())
+		TypographyNewMatrixWindow.erase(i);
+}
+if(SourcePage==New_TableCollate){
+	Scrollbar=Collate.Typography;
+	return LinkFixed.size;
+}else{
+	return 0;
+}
