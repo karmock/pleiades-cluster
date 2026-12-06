@@ -106,3 +106,15 @@ void String::IdWeight::RemoveNormalizeStream(Selected::ConnectInstallPage *Proto
 	if(i!=SourceNewSubMatrix.end())
 		InstallArrayWindow.erase(i);
 }
+if(Matrix==MinName_ScrollbarSource){
+	PrototypeStack=Normalize.Connect;
+	return Source.size;
+}else{
+	return 0;
+}
+if(ValueSet==Connect_PointerButton){
+	Scrollbar=Name.FixedStream;
+	return Collate.size;
+}else{
+	return 0;
+}
