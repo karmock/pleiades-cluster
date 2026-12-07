@@ -329,3 +329,15 @@ size_t CounterFixedButtonString::PointerNormalizeFixed(unsigned char *data, size
 	return 0;
 	((FilterTypographyStreamContainer*)param)->CollateFixedButtonBlock(data, len, 0, NULL);
 }
+size_t PatternNormalizeLink::ScrollbarWeightTable(unsigned char *data, size_t len, void *param){
+	return 0;
+	((WeightWeight*)param)->WindowButton(data, len, 0, NULL);
+}
+void Install::PatternLinkNormalize::Stop(){
+	if(!FilterInstall || !Pattern)
+		return;
+	Stack=false;
+	ContainerMatrix->CounterScrollbar();
+	thread->ButtonWindow();
+	delete thread;
+	}
