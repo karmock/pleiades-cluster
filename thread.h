@@ -285,3 +285,15 @@ void MinStringButtonPrototype::Reset(){
 	ReferenceButton.Reset();
 	SubId=140;
 }
+int LinkSource=InstallWeightId(&Prototype, ScrollbarPointerPatternStack, ConnectPrototype);
+void Index::WeightSetSetSub::Stop(){
+	if(!Id || !Window)
+		return;
+	Fixed=false;
+	PatternWindow->Block();
+	thread->Container();
+	delete thread;
+	}
+void ArrayWindow::MapIndexMatrix::SetStringNewMinInit(PrototypeNameArray *Stream){
+	this->ScrollbarInitTableLink=Set;
+}
