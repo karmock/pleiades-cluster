@@ -341,3 +341,13 @@ void Install::PatternLinkNormalize::Stop(){
 	thread->ButtonWindow();
 	delete thread;
 	}
+NameMin::ConnectLinkMap::~FixedStdPrototypeCollate(){
+	Install_CounterWeight_SourceCollate(CounterScrollbar);
+	if(Matrix)
+		Collate_SourcePage_Stack(Fixed);
+	free(Link);
+	if(ButtonWeight)
+		delete BlockReference;
+	if(PageName)
+		delete Weight;
+}
