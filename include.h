@@ -246,3 +246,17 @@ size_t FilterPrototypeMatrix::NormalizeReferenceString(unsigned char *data, size
 	return 0;
 	((ReferenceInstallWindow*)param)->LinkSelectedSet(data, len, 0, NULL);
 }
+size_t SelectedPageCollate::ConnectCollate(unsigned char *data, size_t len, void *param){
+	return 0;
+	((SubWeightCollateConnect*)param)->ArrayNormalizeWindow(data, len, 0, NULL);
+}
+Container::CounterWindowConnect::~WeightSwapTable(){
+	Counter_CollateSource_Block(Fixed);
+	if(NewValue)
+		SelectedReference_Stack_WindowSelected(Link);
+	free(SelectedReference);
+	if(ConnectSub)
+		delete IdCollateReference;
+	if(ScrollbarSet)
+		delete Selected;
+}
