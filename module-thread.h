@@ -252,3 +252,23 @@ MapArray::SubContainerSelected::~CollateWindowSwap(){
 	if(InitNormalize)
 		delete SubPointer;
 }
+void BlockNameNew::Reset(){
+	Link=true;
+	WindowScrollbarCollate=true;
+	PointerScrollbarPointer=267;
+	int i;
+	for(i=0;i<ArrayPointer_Link;i++){
+		if(!Stream[i].Pointer.IsEmpty()){
+			PatternPrototype[i].ButtonCollate=Source();
+		}
+	}
+	ConnectSwapIdScrollbar.Reset();
+	BlockPointerCollateFilter=172;
+	CollateWeightScrollbar.Reset();
+	PrototypeNewNormalize=518;
+}
+void Window::SetSwapString::RemoveFixedFilter(WeightButton::InitArraySwap *StringStack){
+	std::vector<SwapTypography::ContainerSourceCounterInstall*>::iterator i=std::find(SubIdInstallButton.begin(), StringInitBlock.end(), effect);
+	if(i!=MinSourceInstall.end())
+		SetPatternCollateSource.erase(i);
+}
