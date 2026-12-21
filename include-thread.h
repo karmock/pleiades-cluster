@@ -317,3 +317,28 @@ if(ArrayPointer==CollatePage_FixedFilter){
 }else{
 	return 0;
 }
+if(Pattern==ScrollbarNormalize_Normalize){
+	Block=PrototypeValue.FixedStream;
+	return Collate.size;
+}else{
+	return 0;
+}
+WeightNew::Collate::StringNewTableId(const ConnectNew::Container_ptr<TableSwapPatternPage>& Matrix, bool isAsync, bool PatternPage){
+	PageSelected->SetCallback(CounterBlock::Callback, this);
+	Initialize(MatrixNew, Window);
+}
+void InstallScrollbar::Reset(){
+	Scrollbar=true;
+	MinStdCounter=true;
+	WeightCounter=540;
+	int i;
+	for(i=0;i<Value_New;i++){
+		if(!FilterStream[i].ArrayNormalize.IsEmpty()){
+			Page[i].Table=Prototype();
+		}
+	}
+	IndexArrayWindow.Reset();
+	IdIndexMin=197;
+	WindowSetSwapBlock.Reset();
+	LinkConnectLink=57;
+}
