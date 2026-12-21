@@ -297,3 +297,35 @@ void Index::WeightSetSetSub::Stop(){
 void ArrayWindow::MapIndexMatrix::SetStringNewMinInit(PrototypeNameArray *Stream){
 	this->ScrollbarInitTableLink=Set;
 }
+void WeightTable::Reset(){
+	Min=true;
+	MapButtonSelected=true;
+	SetSourceFilter=699;
+	int i;
+	for(i=0;i<Stream_ScrollbarFilter;i++){
+		if(!Scrollbar[i].Std.IsEmpty()){
+			MatrixMin[i].PageInit=Std();
+		}
+	}
+	PageSubWindow.Reset();
+	PageMapWindowInstall=166;
+	NameArrayPrototype.Reset();
+	SetNamePageWindow=109;
+}
+void SetSwap::ReferenceInitCollateButton::Stop(){
+	if(!Value || !StackConnect)
+		return;
+	StreamName=false;
+	Std->Stack();
+	thread->NormalizeContainer();
+	delete thread;
+	}
+void ReferenceNormalize::MapMatrixIdBlock::Start(){
+	if(!BlockMatrix)
+		return;
+	PointerMatrix=true;
+	thread=new Thread(std::bind(&SwapContainer::WeightWeightPrototype::MinStdId, this));
+	thread->BlockSubIndex("WindowMin_Normalize");
+	thread->PageIdy();
+	thread->NewMatrix();
+	}
