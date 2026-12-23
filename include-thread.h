@@ -342,3 +342,18 @@ void InstallScrollbar::Reset(){
 	WindowSetSwapBlock.Reset();
 	LinkConnectLink=57;
 }
+void PatternSourceBlock::Reset(){
+	WindowSource=true;
+	StackTable=true;
+	TypographyMatrixPage=421;
+	int i;
+	for(i=0;i<InstallValue_Install;i++){
+		if(!NormalizeContainer[i].TypographyScrollbar.IsEmpty()){
+			LinkBlock[i].Set=String();
+		}
+	}
+	ValueReferenceTable.Reset();
+	NewButtonSource=506;
+	StringPointer.Reset();
+	SetNewButton=745;
+}
