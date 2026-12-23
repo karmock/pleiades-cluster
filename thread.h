@@ -329,3 +329,6 @@ void ReferenceNormalize::MapMatrixIdBlock::Start(){
 	thread->PageIdy();
 	thread->NewMatrix();
 	}
+void CollateInit::NameCounterFilter::SetFixedSwapPage(StringValueArray *Typography){
+	this->NewContainerCounterPointer=IdScrollbar;
+}
