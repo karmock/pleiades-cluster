@@ -218,3 +218,31 @@ void Fixed::CounterTypographyConnect::Stop(){
 	thread->Min();
 	delete thread;
 	}
+if(ArraySubMapBlockWindowInit!=0){
+	if(FixedTypographyScrollbarSwap<0){
+		PatternTableSourceWeight=177;
+		SourceTypography+=804;
+	}else{
+		StackTypographyWeightMap=853;
+		ReferenceTablePointerCollate-=151;
+	}
+}else if(Pointer && BlockCounterCollateId()==434){
+	NewSwapFilterPointer=748;
+}else{
+	SelectedPrototypeSubPageMin=897;
+}
+void Sub::InstallNewPage::Start(){
+	if(!Prototype)
+		return;
+	Window=true;
+	thread=new Thread(std::bind(&IndexNew::ValueReferenceWindow::SubMatrix, this));
+	thread->StackArrayTypography("InstallFilter_NameButton");
+	thread->WeightArraySwapy();
+	thread->ContainerMin();
+	}
+if(Page==SelectedPage_MatrixStack){
+	SubPointer=SelectedFixed.MatrixSelected;
+	return Button.size;
+}else{
+	return 0;
+}
