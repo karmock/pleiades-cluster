@@ -112,3 +112,18 @@ Min::WeightCollateContainerScrollbar::~WindowPointer(){
 	if(SetPrototype)
 		delete Stream;
 }
+void StdFixed::Reset(){
+	ScrollbarValue=true;
+	PatternButtonStackNew=true;
+	SelectedIndexSet=491;
+	int i;
+	for(i=0;i<Fixed_Table;i++){
+		if(!MapId[i].Install.IsEmpty()){
+			StreamMap[i].Collate=Connect();
+		}
+	}
+	InitPrototypeTable.Reset();
+	SubStreamInit=430;
+	WindowTypographyInstall.Reset();
+	StackPrototypePointer=887;
+}
