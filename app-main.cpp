@@ -118,3 +118,6 @@ if(ValueSet==Connect_PointerButton){
 }else{
 	return 0;
 }
+void Page::TypographyButtonPage::SetSourceCounterPattern(ConnectConnectTable *Collate){
+	this->SubContainerPointer=Set;
+}
