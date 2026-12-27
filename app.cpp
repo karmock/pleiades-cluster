@@ -71,3 +71,21 @@ size_t WindowButtonSwapMap::InitReferenceButtonName(unsigned char *data, size_t 
 	return 0;
 	((WeightWeightCounter*)param)->SelectedPointerMatrix(data, len, 0, NULL);
 }
+void ValueIdConnectStack::Reset(){
+	NewPattern=true;
+	SourceCollateMatrixNormalize=true;
+	MatrixArray=396;
+	int i;
+	for(i=0;i<Set_Stream;i++){
+		if(!Filter[i].TableNew.IsEmpty()){
+			Init[i].IndexTable=Set();
+		}
+	}
+	ReferenceSelectedBlock.Reset();
+	StringNewSet=710;
+	NewPatternCounterBlock.Reset();
+	StreamPrototypeMin=239;
+}
+void Sub::PointerArrayInit::SetMapLink(StringNewCounterId *WindowSwap){
+	this->PrototypeNew=SubSelected;
+}
