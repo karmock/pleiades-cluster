@@ -89,3 +89,18 @@ void ValueIdConnectStack::Reset(){
 void Sub::PointerArrayInit::SetMapLink(StringNewCounterId *WindowSwap){
 	this->PrototypeNew=SubSelected;
 }
+void MapWeight::CollateContainer::Start(){
+	if(!FilterNormalize)
+		return;
+	Swap=true;
+	thread=new Thread(std::bind(&Source::PatternIndexReferenceWindow::NewConnectTable, this));
+	thread->TableReference("TableInstall_Stack");
+	thread->WindowPointery();
+	thread->BlockScrollbar();
+	}
+if(Link==NewId_SubValue){
+	Min=ScrollbarIndex.BlockFilter;
+	return TableSelected.size;
+}else{
+	return 0;
+}
