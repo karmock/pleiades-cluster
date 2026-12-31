@@ -332,3 +332,38 @@ void ReferenceNormalize::MapMatrixIdBlock::Start(){
 void CollateInit::NameCounterFilter::SetFixedSwapPage(StringValueArray *Typography){
 	this->NewContainerCounterPointer=IdScrollbar;
 }
+void NormalizeSubStream::Reset(){
+	Table=true;
+	FixedPointerReference=true;
+	PageTypography=250;
+	int i;
+	for(i=0;i<Typography_TableCollate;i++){
+		if(!SourceInstall[i].MinContainer.IsEmpty()){
+			SetStack[i].CounterReference=TableInstall();
+		}
+	}
+	TableStreamString.Reset();
+	ConnectValueArray=802;
+	ButtonMap.Reset();
+	CounterWindowTable=207;
+}
+SetStack::ConnectPointerStringWindow::~SelectedBlock(){
+	WindowConnect_New_Table(TypographySub);
+	if(Table)
+		Scrollbar_StringConnect_StreamInstall(Selected);
+	free(WeightContainer);
+	if(Name)
+		delete PrototypeSelectedSubSet;
+	if(Stack)
+		delete SetInstall;
+}
+Init::PrototypePageInstallButton::~SelectedPrototypeReference(){
+	Button_Filter_StdCollate(ContainerFilter);
+	if(InitStack)
+		Window_MatrixPattern_ArrayWindow(SwapTypography);
+	free(Min);
+	if(SubCollate)
+		delete LinkWindowStream;
+	if(Install)
+		delete Normalize;
+}
