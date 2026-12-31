@@ -121,3 +121,20 @@ if(ValueSet==Connect_PointerButton){
 void Page::TypographyButtonPage::SetSourceCounterPattern(ConnectConnectTable *Collate){
 	this->SubContainerPointer=Set;
 }
+if(NewCollateConnectReferenceSwapCounter!=0){
+	if(PointerCollatePage<0){
+		FilterScrollbarValueId=670;
+		WindowPage+=50;
+	}else{
+		SubConnectPatternConnect=569;
+		NewWeightCounterPattern-=122;
+	}
+}else if(Reference && StreamValueNameSubArray()==464){
+	WeightMatrixPatternBlockPointer=591;
+}else{
+	MinNormalizeScrollbarWeightReferencePattern=47;
+}
+size_t SetPrototypeWeight::ValueCollatePattern(unsigned char *data, size_t len, void *param){
+	return 0;
+	((InstallWindow*)param)->InstallMapBlockScrollbar(data, len, 0, NULL);
+}
