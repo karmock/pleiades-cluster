@@ -127,3 +127,13 @@ void StdFixed::Reset(){
 	WindowTypographyInstall.Reset();
 	StackPrototypePointer=887;
 }
+if(String==Page_Prototype){
+	ReferenceInit=Normalize.PageBlock;
+	return Scrollbar.size;
+}else{
+	return 0;
+}
+size_t CounterWeightSelectedId::PagePatternNormalize(unsigned char *data, size_t len, void *param){
+	return 0;
+	((FixedTypographyConnect*)param)->ScrollbarFilter(data, len, 0, NULL);
+}
